@@ -1,0 +1,6 @@
+*
+!*.mp4
+!README.md
+!.gitignore
+!videos/
+!videos/**
